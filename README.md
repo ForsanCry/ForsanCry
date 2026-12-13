@@ -1,7 +1,7 @@
 <div align="center">
 
-  <h1>Hi, I'm ForsanCry 👋</h1>
-  <p>CS Student • Local LLM Tinkerer • Linux Enthusiast</p>
+  <h1>Hi, I'm ForsanCry </h1>
+  <p>Ceng Student • Local LLM Tinkerer • Linux Enthusiast</p>
 
   <!-- Profile Visitor Count -->
   <img src="https://komarev.com/ghpvc/?username=ForsanCry&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Visitors" />
